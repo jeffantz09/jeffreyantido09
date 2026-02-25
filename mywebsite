@@ -1,0 +1,111 @@
+/* BASIC STYLING */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f7f7;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background-color: #1E90FF;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 10px auto;
+    object-fit: cover;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* SECTIONS */
+section {
+    padding: 20px;
+    margin: 10px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+h1, h2 {
+    margin: 0 0 10px 0;
+}
+
+/* PORTFOLIO IMAGE */
+.portfolio-pic {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 10px auto;
+    display: block;
+}.portfolio-item {
+    margin: 20px auto;
+    text-align: center;
+}
+
+.portfolio-pic {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #222;
+    color: white;
+}.portfolio-item {
+    margin: 20px auto;
+    text-align: center;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeffrey Antido - Freelance Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Jeffrey Antido</h1>
+        <p>Freelance Virtual Assistant / Data Entry / Social Media Management</p>
+        <img src="jeff.jpg.jpg" alt="Jeffrey Antido" class="profile-pic">
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hello! I am Jeffrey, a professional Virtual Assistant ready to help with data entry, social media management, and content writing for your business.</p>
+    </section>
+
+    <section id="services">
+        <h2>Services</h2>
+        <ul>
+            <li>Data Entry</li>
+            <li>Social Media Management</li>
+            <li>Content Writing</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: jeffreyantido09@yahoo.com</p>
+        <p>Phone: +63 9120428842</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Jeffrey Antido. All rights reserved.</p>
+    </footer>
+</body>
+</html>
+"initial upload"
